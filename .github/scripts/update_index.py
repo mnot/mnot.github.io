@@ -68,19 +68,23 @@ def escape(text: str) -> str:
     return text
 
 
-def entry(repo: dict) -> str:
-    """Link text is the description up to the first ':' or '--'; the rest follows."""
-    name = repo["name"]
+def split_description(repo: dict) -> tuple[str, str]:
+    """Link text (up to the first ':' or '--', else the name) and what follows it."""
     desc = (repo["description"] or "").strip()
     head, tail = desc, ""
     if (sep := re.search(r"\s*(:|--)", desc)) and sep.start() > 0:
         head, tail = desc[: sep.start()], desc[sep.start() :]
-    return f"* [{escape(head or name)}]({name}/){escape(tail)}"
+    return head or repo["name"], tail
+
+
+def entry(repo: dict) -> str:
+    head, tail = split_description(repo)
+    return f"* [{escape(head)}]({repo['name']}/){escape(tail)}"
 
 
 def main() -> int:
     owner = os.environ.get("GITHUB_REPOSITORY_OWNER") or "mnot"
-    repos = sorted(pages_repos(owner), key=lambda r: r["name"].lower())
+    repos = sorted(pages_repos(owner), key=lambda r: split_description(r)[0].lower())
     lines = [entry(r) for r in repos if served_here(r["name"])]
     if not lines:
         print("No repos found; refusing to empty the list", file=sys.stderr)
