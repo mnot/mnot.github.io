@@ -62,12 +62,20 @@ def served_here(name: str) -> bool:
         raise
 
 
-def entry(repo: dict) -> str:
-    name = repo["name"]
-    text = (repo["description"] or "").strip() or name
+def escape(text: str) -> str:
     for ch, esc in (("<", "&lt;"), (">", "&gt;"), ("[", r"\["), ("]", r"\]")):
         text = text.replace(ch, esc)
-    return f"* [{text}]({name}/)"
+    return text
+
+
+def entry(repo: dict) -> str:
+    """Link text is the description up to the first ':' or '--'; the rest follows."""
+    name = repo["name"]
+    desc = (repo["description"] or "").strip()
+    head, tail = desc, ""
+    if (sep := re.search(r"\s*(:|--)", desc)) and sep.start() > 0:
+        head, tail = desc[: sep.start()], desc[sep.start() :]
+    return f"* [{escape(head or name)}]({name}/){escape(tail)}"
 
 
 def main() -> int:

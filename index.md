@@ -5,9 +5,9 @@ layout: front
 You're probably looking for something like:
 
 <!-- repos:start -->
-* [What's hitting your site, classified by how it behaves -- not just what it claims to be.](agent-census/)
+* [What's hitting your site, classified by how it behaves](agent-census/) -- not just what it claims to be.
 * [Lint HTTP responses across Common Crawl and report aggregate findings](cc-lint/)
-* [dns-filtering-transparency](dns-filtering-transparency/)
+* [Internet-Draft for DNS Filtering Transparency](dns-filtering-transparency/)
 * [draft-iab-arch-principles](draft-iab-arch-principles/)
 * [Looking at how the Web uses feeds](feed-survey/)
 * [declarative client-side inclusion for the Web](hinclude/)
