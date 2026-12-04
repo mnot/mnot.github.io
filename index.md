@@ -19,4 +19,4 @@ You're probably looking for something like:
 * [Visualisation of W3C community groups](w3c-community/)
 <!-- repos:end -->
 
-If not, try [my home page](https://www.mnot.net/).
+If not, try [my home page](https://mnot.net/).
