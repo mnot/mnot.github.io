@@ -5,18 +5,18 @@ layout: front
 You're probably looking for something like:
 
 <!-- repos:start -->
-* [agent-census](agent-census/) - What's hitting your site, classified by how it behaves -- not just what it claims to be.
-* [cc-lint](cc-lint/) - Lint HTTP responses across Common Crawl and report aggregate findings
+* [What's hitting your site, classified by how it behaves -- not just what it claims to be.](agent-census/)
+* [Lint HTTP responses across Common Crawl and report aggregate findings](cc-lint/)
 * [dns-filtering-transparency](dns-filtering-transparency/)
 * [draft-iab-arch-principles](draft-iab-arch-principles/)
-* [feed-survey](feed-survey/) - Looking at how the Web uses feeds
-* [hinclude](hinclude/) - declarative client-side inclusion for the Web
-* [I-D](I-D/) - My Internet-Drafts
-* [ianabis-spec-reqd](ianabis-spec-reqd/) - draft-ietf-ianabis-spec-reqd
-* [ietf-comments](ietf-comments/) - Automating IETF comment handling
+* [Looking at how the Web uses feeds](feed-survey/)
+* [declarative client-side inclusion for the Web](hinclude/)
+* [My Internet-Drafts](I-D/)
+* [draft-ietf-ianabis-spec-reqd](ianabis-spec-reqd/)
+* [Automating IETF comment handling](ietf-comments/)
 * [ietf-decisions](ietf-decisions/)
-* [redbot](redbot/) - REDbot is lint for HTTP resources.
-* [w3c-community](w3c-community/) - Visualisation of W3C community groups
+* [REDbot is lint for HTTP resources.](redbot/)
+* [Visualisation of W3C community groups](w3c-community/)
 <!-- repos:end -->
 
 If not, try [my home page](https://www.mnot.net/).

@@ -64,9 +64,10 @@ def served_here(name: str) -> bool:
 
 def entry(repo: dict) -> str:
     name = repo["name"]
-    desc = (repo["description"] or "").strip()
-    desc = desc.replace("<", "&lt;").replace(">", "&gt;")
-    return f"* [{name}]({name}/) - {desc}" if desc else f"* [{name}]({name}/)"
+    text = (repo["description"] or "").strip() or name
+    for ch, esc in (("<", "&lt;"), (">", "&gt;"), ("[", r"\["), ("]", r"\]")):
+        text = text.replace(ch, esc)
+    return f"* [{text}]({name}/)"
 
 
 def main() -> int:
