@@ -5,16 +5,16 @@ layout: front
 You're probably looking for something like:
 
 <!-- repos:start -->
-* [What's hitting your site, classified by how it behaves](agent-census/) -- not just what it claims to be.
-* [Lint HTTP responses across Common Crawl and report aggregate findings](cc-lint/)
-* [Internet-Draft for DNS Filtering Transparency](dns-filtering-transparency/)
-* [draft-iab-arch-principles](draft-iab-arch-principles/)
-* [Looking at how the Web uses feeds](feed-survey/)
+* [Agent-Census](agent-census/): What's hitting your site, classified by how it behaves
+* [CC-Lint](cc-lint/): Lint HTTP responses across Common Crawl and report aggregate findings
+* [draft-ietf-dnsop-filtering-transparency](dns-filtering-transparency/): DNS Filtering Transparency
+* [draft-iab-arch-principles](draft-iab-arch-principles/): More Architectural Principles of the Internet
+* [Feed-Survey](feed-survey/): Looking at how the Web uses feeds
 * [declarative client-side inclusion for the Web](hinclude/)
 * [My Internet-Drafts](I-D/)
-* [draft-ietf-ianabis-spec-reqd](ianabis-spec-reqd/)
+* [draft-ietf-ianabis-spec-reqd](ianabis-spec-reqd/): Specification Required Sub-Policies
 * [Automating IETF comment handling](ietf-comments/)
-* [ietf-decisions](ietf-decisions/)
+* [draft-nottnick-ietf-decisions](ietf-decisions/): Making Decisions in IETF Working Groups
 * [REDbot is lint for HTTP resources.](redbot/)
 * [Visualisation of W3C community groups](w3c-community/)
 <!-- repos:end -->
