@@ -4,13 +4,6 @@ layout: front
 
 You're probably looking for something like:
 
-* [Internet-Drafts](I-D/) - my IETF Internet-Drafts
-* [Feed Survey](feed-survey/) - how the Web uses Feeds
-
-If not, try [my home page](https://www.mnot.net/).
-
-## All projects
-
 <!-- repos:start -->
 * [agent-census](agent-census/) - What's hitting your site, classified by how it behaves -- not just what it claims to be.
 * [cc-lint](cc-lint/) - Lint HTTP responses across Common Crawl and report aggregate findings
@@ -25,3 +18,5 @@ If not, try [my home page](https://www.mnot.net/).
 * [redbot](redbot/) - REDbot is lint for HTTP resources.
 * [w3c-community](w3c-community/) - Visualisation of W3C community groups
 <!-- repos:end -->
+
+If not, try [my home page](https://www.mnot.net/).
