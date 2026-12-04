@@ -10,10 +10,10 @@ You're probably looking for something like:
 * [draft-ietf-dnsop-filtering-transparency](dns-filtering-transparency/): DNS Filtering Transparency
 * [draft-iab-arch-principles](draft-iab-arch-principles/): More Architectural Principles of the Internet
 * [Feed-Survey](feed-survey/): Looking at how the Web uses feeds
-* [declarative client-side inclusion for the Web](hinclude/)
+* [HInclude](hinclude/): Declarative client-side inclusion for the Web
 * [My Internet-Drafts](I-D/)
 * [draft-ietf-ianabis-spec-reqd](ianabis-spec-reqd/): Specification Required Sub-Policies
-* [Automating IETF comment handling](ietf-comments/)
+* [ietf-comments](ietf-comments/): Automating IETF comment handling
 * [draft-nottnick-ietf-decisions](ietf-decisions/): Making Decisions in IETF Working Groups
 * [REDbot is lint for HTTP resources.](redbot/)
 * [Visualisation of W3C community groups](w3c-community/)
